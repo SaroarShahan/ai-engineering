@@ -1,0 +1,16 @@
+{
+  "name": "ai-engineering",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "author": "SaroarShahan <saroar.shahan@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "start": "vite"
+  },
+  "dependencies": {
+    "openai": "^6.48.0"
+  },
+  "devDependencies": {
+    "vite": "^8.1.5"
+  }
+}
